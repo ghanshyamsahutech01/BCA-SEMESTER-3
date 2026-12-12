@@ -43,6 +43,6 @@ void main(){
         printf("\nP%d \t\t%d \t\t%d \t\t%d", i, bt[i], wt[i], tat[i]);
     }
     printf("\nAverage Waiting Time: %f", wtavg/n);
-    printf("\nAverage Turnaround Time: %f", tatavg/n);
+    printf("\nAverage Turnaround Time: %f/n", tatavg/n);
     //getch();
 }
